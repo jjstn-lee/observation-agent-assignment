@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --parchment: #fafaf8;
+  --rule: #d0d0cc;
+  --rule-dark: #b8b8b4;
+  --navy: #1e3a5f;
+  --navy-light: #2a5080;
+  --navy-fg: #1e3a5f;
+  --charcoal: #1a1a1f;
+  --muted: #888888;
+  --muted-light: #aaaaaa;
+  --footnote-bg: #f4f4f0;
+  --valid-green: #2a7a4f;
+  --invalid-red: #c0392b;
+}
+
+[data-theme="dark"] {
+  --parchment: #12121a;
+  --footnote-bg: #1b1b24;
+  --rule: #26263a;
+  --rule-dark: #35354a;
+  --charcoal: #deded6;
+  --muted: #8080a0;
+  --muted-light: #50507a;
+  --navy-fg: #6a9ed8;
+  --valid-green: #3dba72;
+  --invalid-red: #e85445;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --parchment: #12121a;
+    --footnote-bg: #1b1b24;
+    --rule: #26263a;
+    --rule-dark: #35354a;
+    --charcoal: #deded6;
+    --muted: #8080a0;
+    --muted-light: #50507a;
+    --navy-fg: #6a9ed8;
+    --valid-green: #3dba72;
+    --invalid-red: #e85445;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--parchment);
+  color: var(--charcoal);
+  font-family: 'IBM Plex Sans Condensed', ui-sans-serif, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.font-mono {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+::selection {
+  background: var(--navy-fg);
+  color: var(--parchment);
+}
+
+:focus-visible {
+  outline: 2px solid var(--navy);
+  outline-offset: 2px;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--parchment);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--rule);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--navy);
+}
+
+/* Hero stats: horizontal on desktop, stacked on mobile */
+.hero-stats {
+  display: flex;
+}
+.hero-stat {
+  flex: 1;
+  padding: 16px 32px;
+}
+
+@keyframes email-backdrop-in {
+  from { opacity: 0 }
+  to   { opacity: 1 }
+}
+@keyframes email-panel-in {
+  from { opacity: 0; transform: translateY(10px) }
+  to   { opacity: 1; transform: translateY(0) }
+}
+@keyframes artifact-backdrop-in {
+  from { opacity: 0 }
+  to   { opacity: 1 }
+}
+@keyframes artifact-panel-in {
+  from { opacity: 0; transform: translateY(10px) }
+  to   { opacity: 1; transform: translateY(0) }
+}

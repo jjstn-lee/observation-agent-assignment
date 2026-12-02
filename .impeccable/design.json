@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-28T00:00:00Z",
+  "title": "Design System: Process Intelligence Dashboard",
+  "extensions": {
+    "colorMeta": {
+      "navy":        { "role": "primary",   "displayName": "Deep Navy",          "canonical": "#1e3a5f", "tonalRamp": ["#0a1826","#111f33","#162840","#1e3a5f","#2a5080","#3d6fa3","#6a9ec8","#9ec5e0","#c8dff0","#e8f1f8"] },
+      "navy-light":  { "role": "primary",   "displayName": "Navy Light",         "canonical": "#2a5080", "tonalRamp": ["#111f33","#1a3352","#2a5080","#3d6fa3","#5589be","#7aadd4","#a4c7e4","#c8dff0","#e4f0f8","#f2f7fb"] },
+      "parchment":   { "role": "neutral",   "displayName": "Parchment",          "canonical": "#fafaf8", "tonalRamp": ["#c0c0bc","#cececa","#d8d8d4","#e4e4e0","#eeeeed","#f4f4f0","#f7f7f5","#fafaf8","#fcfcfb","#fefefe"] },
+      "footnote-bg": { "role": "neutral",   "displayName": "Footnote Bg",        "canonical": "#f4f4f0", "tonalRamp": ["#b0b0ac","#bebebc","#cacac6","#d6d6d2","#e2e2de","#eaeae6","#f0f0ec","#f4f4f0","#f8f8f6","#fcfcfb"] },
+      "charcoal":    { "role": "neutral",   "displayName": "Charcoal",           "canonical": "#1a1a1f", "tonalRamp": ["#0a0a0d","#111114","#1a1a1f","#28282f","#3c3c44","#555560","#787884","#9898a4","#bbbbc4","#dddde4"] },
+      "rule":        { "role": "neutral",   "displayName": "Rule",               "canonical": "#d0d0cc", "tonalRamp": ["#888884","#9c9c98","#adadaa","#bebebc","#c8c8c4","#d0d0cc","#dadad8","#e4e4e2","#eeeeec","#f6f6f5"] },
+      "rule-dark":   { "role": "neutral",   "displayName": "Rule Dark",          "canonical": "#b8b8b4", "tonalRamp": ["#6c6c68","#808080","#8e8e8c","#9e9e9c","#a8a8a4","#b8b8b4","#c4c4c0","#d4d4d0","#e4e4e0","#f2f2f0"] },
+      "muted":       { "role": "neutral",   "displayName": "Muted",              "canonical": "#888888", "tonalRamp": ["#303030","#484848","#5c5c5c","#707070","#888888","#9c9c9c","#b0b0b0","#c4c4c4","#d8d8d8","#ececec"] },
+      "muted-light": { "role": "neutral",   "displayName": "Muted Light",        "canonical": "#aaaaaa", "tonalRamp": ["#484848","#606060","#747474","#8a8a8a","#9c9c9c","#aaaaaa","#bcbcbc","#cccccc","#dcdcdc","#ececec"] },
+      "valid-green": { "role": "secondary", "displayName": "Verification Green", "canonical": "#2a7a4f", "tonalRamp": ["#0f2e1e","#163f28","#1e5236","#2a7a4f","#36a068","#52c082","#7dd4a0","#a6e3c0","#ccf0dc","#e8f9f0"] },
+      "invalid-red": { "role": "tertiary",  "displayName": "Void Red",           "canonical": "#c0392b", "tonalRamp": ["#4a1510","#6e1f17","#941f19","#c0392b","#d64c3f","#e37068","#ed9890","#f4bdb8","#f9dad8","#fcecea"] },
+      "hover-row":   { "role": "neutral",   "displayName": "Hover Row",          "canonical": "#f7f7f5", "tonalRamp": ["#c8c8c4","#d4d4d0","#e0e0dc","#eaeae8","#f0f0ee","#f4f4f2","#f7f7f5","#fafaf8","#fcfcfb","#fefefe"] }
+    },
+    "typographyMeta": {
+      "display":  { "displayName": "Display",  "purpose": "Hero stat values: total hours, total dollars." },
+      "headline": { "displayName": "Headline", "purpose": "Process names in the ranked table. Primary finding identity." },
+      "title":    { "displayName": "Title",    "purpose": "Frequency labels and mid-hierarchy prose in table rows." },
+      "body":     { "displayName": "Body",     "purpose": "Process descriptions, citation relevance notes, footnote estimate text." },
+      "label":    { "displayName": "Label",    "purpose": "Column headers, section separators, stat labels, top bar product name. Always uppercase, tracked." }
+    },
+    "shadows": [],
+    "motion": [
+      { "name": "row-transition", "value": "background 100ms", "purpose": "Row hover and expand/collapse background transition. Fast and mechanical, not decorative." }
+    ],
+    "breakpoints": [
+      { "name": "table-scroll", "value": "760px", "purpose": "Process table switches to horizontal scroll below this width." }
+    ]
+  },
+  "components": [
+    {
+      "name": "Top Bar",
+      "kind": "nav",
+      "refersTo": null,
+      "description": "Full-width navy header. Product name left, corpus count center-left, synthesis date right. No citation count, no batch count, no buttons.",
+      "html": "<header class=\"ds-topbar\"><div class=\"ds-topbar-left\"><span class=\"ds-topbar-title\">PROCESS INTELLIGENCE DASHBOARD</span><span class=\"ds-topbar-meta\">ENRON CORP · 3,240 EMAILS ANALYZED</span></div><div class=\"ds-topbar-right\">2026-11-28</div></header>",
+      "css": ".ds-topbar { background: #1e3a5f; display: flex; align-items: center; justify-content: space-between; padding: 12px 32px; } .ds-topbar-left { display: flex; align-items: baseline; gap: 20px; } .ds-topbar-title { font-family: 'IBM Plex Sans Condensed', ui-sans-serif, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #fff; } .ds-topbar-meta { font-family: 'IBM Plex Sans Condensed', ui-sans-serif, sans-serif; font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.5); } .ds-topbar-right { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10px; color: rgba(255,255,255,0.5); font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Hero Stats (2-tile)",
+      "kind": "custom",
+      "refersTo": null,
+      "description": "Two top-line stats: recoverable hours and monthly dollar value. Citation pass rate is intentionally omitted — executive audience. Dollar stat receives navy text.",
+      "html": "<div class=\"ds-hero-stats\"><div class=\"ds-hero-stat\"><div class=\"ds-hero-stat-label\">Recoverable Hrs / Month</div><div class=\"ds-hero-stat-value\">350.5</div><div class=\"ds-hero-stat-sub\">25 documented workflows</div></div><div class=\"ds-hero-stat\"><div class=\"ds-hero-stat-label\">Monthly Value at $85 / hr</div><div class=\"ds-hero-stat-value ds-hero-stat-value--accent\">$29,793</div><div class=\"ds-hero-stat-sub\">automation opportunity estimate</div></div></div>",
+      "css": ".ds-hero-stats { display: flex; border-bottom: 1px solid #d0d0cc; } .ds-hero-stat { flex: 1; padding: 16px 32px; border-right: 1px solid #d0d0cc; } .ds-hero-stat:last-child { border-right: none; } .ds-hero-stat-label { font-family: 'IBM Plex Sans Condensed', ui-sans-serif, sans-serif; font-size: 9px; font-weight: 600; letter-spacing: 0.13em; text-transform: uppercase; color: #888888; margin-bottom: 3px; } .ds-hero-stat-value { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 28px; font-weight: 500; letter-spacing: -0.02em; color: #1a1a1f; font-variant-numeric: tabular-nums; font-feature-settings: 'tnum'; } .ds-hero-stat-value--accent { color: #1e3a5f; } .ds-hero-stat-sub { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10px; color: #aaaaaa; margin-top: 2px; font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Process Row (default)",
+      "kind": "custom",
+      "refersTo": "process-row-default",
+      "description": "A table row button. 6-column CSS Grid (rank, name+desc, hrs/mo, $/mo, frequency, potential). Badges: YES / PARTIAL / NO.",
+      "html": "<button class=\"ds-process-row\"><div class=\"ds-row-rank\"><span class=\"ds-row-rank-num\">01</span><svg class=\"ds-row-chevron\" width=\"11\" height=\"11\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"9 18 15 12 9 6\"/></svg></div><div class=\"ds-row-name\"><div class=\"ds-row-title\">Sitara Deal Entry and Correction</div><div class=\"ds-row-desc\">Logistics, settlements, risk, and scheduling staff manually create and correct deals across Sitara, Unify, Tagg, and EOL.</div></div><div class=\"ds-row-num-cell\"><span class=\"ds-row-num\">22.3</span><div class=\"ds-magnitude-bar\"><div class=\"ds-magnitude-fill\" style=\"width:74%\"></div></div></div><div class=\"ds-row-num-cell\"><span class=\"ds-row-num ds-row-num--navy\">$1,896</span><div class=\"ds-magnitude-bar\"><div class=\"ds-magnitude-fill\" style=\"width:74%\"></div></div></div><div class=\"ds-row-freq\">Daily</div><div><span class=\"ds-potential-badge ds-potential-badge--high\">YES</span></div></button>",
+      "css": ".ds-process-row { display: grid; grid-template-columns: 36px minmax(220px,1fr) 88px 96px 68px 68px; gap: 14px; padding: 10px 32px; border: none; border-bottom: 1px solid #d0d0cc; background: transparent; cursor: pointer; align-items: start; text-align: left; width: 100%; transition: background 100ms; } .ds-process-row:hover { background: #f7f7f5; } .ds-row-rank { display: flex; align-items: center; gap: 4px; padding-top: 1px; } .ds-row-rank-num { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10px; color: #aaaaaa; font-variant-numeric: tabular-nums; } .ds-row-chevron { color: #aaaaaa; } .ds-row-title { font-family: 'IBM Plex Sans Condensed', ui-sans-serif, sans-serif; font-size: 13px; font-weight: 700; line-height: 1.3; color: #1a1a1f; } .ds-row-desc { font-family: 'IBM Plex Sans Condensed', ui-sans-serif, sans-serif; font-size: 10px; color: #888888; line-height: 1.5; margin-top: 2px; } .ds-row-num { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #1a1a1f; font-variant-numeric: tabular-nums; font-feature-settings: 'tnum'; } .ds-row-num--navy { color: #1e3a5f; font-weight: 500; } .ds-magnitude-bar { height: 3px; margin-top: 4px; background: #d0d0cc; border-radius: 1px; overflow: hidden; } .ds-magnitude-fill { height: 3px; background: #1e3a5f; border-radius: 1px; } .ds-row-freq { font-family: 'IBM Plex Sans Condensed', ui-sans-serif, sans-serif; font-size: 11px; color: #1a1a1f; padding-top: 1px; } .ds-potential-badge { font-family: 'IBM Plex Sans Condensed', ui-sans-serif, sans-serif; font-size: 9px; font-weight: 700; letter-spacing: 0.1em; padding: 2px 6px; border: 1px solid; border-radius: 2px; text-transform: uppercase; display: inline-block; } .ds-potential-badge--high { border-color: #1e3a5f; color: #1e3a5f; } .ds-potential-badge--medium { border-color: #888888; color: #888888; } .ds-potential-badge--low { border-color: #b8b8b4; color: #aaaaaa; }"
+    },
+    {
+      "name": "Process Row (expanded footnote)",
+      "kind": "custom",
+      "refersTo": "process-row-expanded",
+      "description": "Inline evidence block revealed on expand. Estimate reasoning followed by citation items. 'Supporting Evidence — N sources' label replaces 'Evidence — N citations'.",
+      "html": "<div class=\"ds-footnote\"><div></div><div class=\"ds-footnote-body\"><p class=\"ds-footnote-estimate\"><span class=\"ds-footnote-estimate-label\">Estimate:&nbsp;</span>Deal entry and correction requests arrive multiple times per day from counterparties and schedulers. Supporting emails show individual correction cycles taking 15–60 minutes each; at observed request volumes this accumulates to roughly 22 hours per month.</p><div class=\"ds-footnote-evidence-label\">Supporting Evidence — 4 sources</div><div class=\"ds-citation-item\"><div class=\"ds-citation-stripe ds-citation-stripe--valid\"><p class=\"ds-citation-quote\">&ldquo;Please can you extend sitara deal ticket 16888 to the 15th? 14 dec. flowed on this day.&rdquo;</p><div class=\"ds-citation-meta\"><a href=\"/corpus/farmer-d/logistics/806.\" class=\"ds-citation-path\">farmer-d › logistics › 806<svg width=\"9\" height=\"9\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" style=\"display:inline;margin-left:3px;vertical-align:middle\"><path d=\"M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6\"/><polyline points=\"15 3 21 3 21 9\"/><line x1=\"10\" y1=\"14\" x2=\"21\" y2=\"3\"/></svg></a><span class=\"ds-citation-stamp ds-citation-stamp--valid\">✓ VERIFIED</span></div><p class=\"ds-citation-relevance\">Typical scheduler request to manually update Sitara after spotting uncovered flow.</p></div></div></div></div>",
+      "css": ".ds-footnote { display: grid; grid-template-columns: 36px minmax(220px,1fr) 88px 96px 68px 68px; gap: 14px; padding: 12px 32px 16px; background: #f4f4f0; border-top: 1px solid #d0d0cc; border-bottom: 1px solid #b8b8b4; } .ds-footnote-estimate { font-family: 'IBM Plex Sans Condensed', ui-sans-serif, sans-serif; font-size: 10px; color: #888888; margin: 0 0 12px; line-height: 1.5; } .ds-footnote-estimate-label { font-weight: 600; color: #1a1a1f; text-transform: uppercase; font-size: 9px; letter-spacing: 0.1em; } .ds-footnote-evidence-label { font-family: 'IBM Plex Sans Condensed', ui-sans-serif, sans-serif; font-size: 9px; font-weight: 700; color: #888888; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 8px; } .ds-citation-stripe { padding-left: 10px; margin-bottom: 10px; } .ds-citation-stripe--valid { border-left: 2px solid #1e3a5f; } .ds-citation-stripe--void { border-left: 2px solid #c0392b; } .ds-citation-quote { font-family: 'IBM Plex Sans Condensed', ui-sans-serif, sans-serif; font-size: 11px; font-style: italic; color: #444; line-height: 1.6; margin: 0 0 3px; } .ds-citation-meta { display: flex; align-items: center; gap: 12px; } .ds-citation-path { font-family: 'IBM Plex Sans Condensed', ui-sans-serif, sans-serif; font-size: 10px; color: #1e3a5f; text-decoration: none; display: inline-flex; align-items: center; gap: 3px; } .ds-citation-path:hover { text-decoration: underline; } .ds-citation-stamp { font-family: 'IBM Plex Sans Condensed', ui-sans-serif, sans-serif; font-size: 9px; font-weight: 700; letter-spacing: 0.08em; } .ds-citation-stamp--valid { color: #2a7a4f; } .ds-citation-stamp--unconfirmed { color: #c0392b; } .ds-citation-relevance { font-family: 'IBM Plex Sans Condensed', ui-sans-serif, sans-serif; font-size: 10px; color: #888888; margin-top: 2px; line-height: 1.4; }"
+    },
+    {
+      "name": "Magnitude Bar",
+      "kind": "custom",
+      "refersTo": null,
+      "description": "3px-tall inline bar beneath a numeric cell. Track is rule (#d0d0cc), fill is navy (#1e3a5f). Width is value/max × 100%.",
+      "html": "<div class=\"ds-magnitude-track\"><div class=\"ds-magnitude-fill\" style=\"width:65%\"></div></div>",
+      "css": ".ds-magnitude-track { height: 3px; margin-top: 4px; background: #d0d0cc; border-radius: 1px; overflow: hidden; width: 100%; } .ds-magnitude-fill { height: 3px; background: #1e3a5f; border-radius: 1px; }"
+    },
+    {
+      "name": "Preliminary Findings (collapsible)",
+      "kind": "custom",
+      "refersTo": null,
+      "description": "Collapsible section for unconfirmed patterns (formerly 'Weak Signals'). Toggle button, observation text, supporting source count. No batch references.",
+      "html": "<section class=\"ds-prelim\"><button class=\"ds-prelim-toggle\"><svg width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"9 18 15 12 9 6\"/></svg><span class=\"ds-prelim-label\">Preliminary Findings</span><span class=\"ds-prelim-count\">(3)</span><span class=\"ds-prelim-desc\">— Patterns observed in limited evidence — not yet confirmed</span></button></section>",
+      "css": ".ds-prelim { border-top: 1px solid #d0d0cc; } .ds-prelim-toggle { width: 100%; display: flex; align-items: center; gap: 8px; padding: 16px 32px; background: transparent; border: none; cursor: pointer; text-align: left; transition: background 100ms; } .ds-prelim-toggle:hover { background: #f7f7f5; } .ds-prelim-label { font-family: 'IBM Plex Sans Condensed', ui-sans-serif, sans-serif; font-size: 9px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #888888; } .ds-prelim-count { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10px; color: #aaaaaa; } .ds-prelim-desc { font-family: 'IBM Plex Sans Condensed', ui-sans-serif, sans-serif; font-size: 10px; color: #aaaaaa; }"
+    },
+    {
+      "name": "Table Column Header",
+      "kind": "custom",
+      "refersTo": null,
+      "description": "6-column grid header row. Labels: #, Process & Description, Hrs / Mo, $ / Mo, Frequency, Potential.",
+      "html": "<div class=\"ds-table-header\"><div class=\"ds-th\">#</div><div class=\"ds-th\">Process &amp; Description</div><div class=\"ds-th\">Hrs / Mo</div><div class=\"ds-th\">$ / Mo</div><div class=\"ds-th\">Frequency</div><div class=\"ds-th\">Potential</div></div>",
+      "css": ".ds-table-header { display: grid; grid-template-columns: 36px minmax(220px,1fr) 88px 96px 68px 68px; gap: 14px; padding: 12px 32px 8px; border-bottom: 2px solid #1a1a1f; } .ds-th { font-family: 'IBM Plex Sans Condensed', ui-sans-serif, sans-serif; font-size: 9px; font-weight: 600; letter-spacing: 0.13em; text-transform: uppercase; font-variant-caps: small-caps; color: #888888; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Actuarial Opinion Letter",
+    "overview": "The Process Intelligence Dashboard is designed as a formal actuarial document, not a product dashboard. Its grammar is the ruled ledger table: continuous hairline-separated rows on off-white stock, every finding presented as a line item, every expanded row a formal evidence footnote with verbatim quote and verification stamp. The floating-card grid that is category default for dashboards is explicitly refused; there are no rounded cards, no decorative panels, and no gradient fills. The density is high by design — this is an instrument for experts who need to see everything at once.\n\nChrome is the only place for color. Deep navy (#1e3a5f) owns the top bar and table header accent, nothing else. The ground is off-white parchment (#fafaf8) with charcoal text (#1a1a1f). Structural lines are hairlines drawn in rule (#d0d0cc). Dollar values in the table receive a navy tint to distinguish them from neutral hour counts. Everything else is text weight, not color.\n\nThe two type families are task-matched. IBM Plex Mono (tabular, feature \"tnum\") handles all numeric columns — hours, dollars — where columnar alignment is load-bearing. IBM Plex Sans Condensed carries labels, descriptions, section heads, and citation path links. At the tight sizes this system uses (9px–13px), Condensed earns density without sacrificing readability.",
+    "keyCharacteristics": [
+      "Dense ruled-table layout; no floating cards, no grid panels",
+      "Off-white (#fafaf8) ground; deep navy (#1e3a5f) chrome only",
+      "IBM Plex Mono for all numerics; IBM Plex Sans Condensed for labels and navigation links",
+      "Inline 3px magnitude bar encodes relative value beneath each numeric cell",
+      "Expand-in-place footnote block: row expands to reveal verbatim citations with ✓ VERIFIED / ✗ UNCONFIRMED stamps",
+      "Zero border radius on interactive elements; 1–2px only on micro-components (bars, scrollbar)",
+      "Citation paths displayed as breadcrumb (a › b › c) with ExternalLink icon — sans-serif, not monospace"
+    ],
+    "rules": [
+      { "name": "The Navy-Chrome-Only Rule",    "body": "Navy (#1e3a5f) is restricted to the top bar background, the $/Mo value column tint, and left border stripes on valid citations. It does not appear as a panel fill, card background, button fill, or decorative element anywhere else on the surface.", "section": "colors" },
+      { "name": "The Two-State Validity Rule",  "body": "#2a7a4f and #c0392b appear only as validity stamps (✓ VERIFIED / ✗ UNCONFIRMED). They are not used for status badges, category tags, or any decoration unrelated to citation verification.", "section": "colors" },
+      { "name": "The Mono-Numeric Rule",        "body": "Every column displaying a quantity — hours per month, dollars per month, citation count — uses IBM Plex Mono with font-feature-settings 'tnum' active. Identifier strings (citation paths) use IBM Plex Sans Condensed.", "section": "typography" },
+      { "name": "The No-Display-Face Rule",     "body": "No system font faces (Georgia, Times, Arial) appear anywhere. No display serif, no decorative script, no icon font. The two-family set is closed.", "section": "typography" },
+      { "name": "The No-Shadow Rule",           "body": "No box-shadow or drop-shadow is applied to any element. Depth is tonal only: parchment → hover-row → footnote-bg.", "section": "elevation" },
+      { "name": "The Zero-Radius Rule",         "body": "Interactive and structural elements carry no border-radius. Rounded corners are reserved for sub-pixel decorative elements (bars, scrollbar) only.", "section": "shapes" }
+    ],
+    "dos": [
+      "Do use IBM Plex Mono (font-feature-settings 'tnum') for every numeric value: hours, dollars, counts, percentages.",
+      "Do use the 6-column CSS Grid template (36px minmax(220px,1fr) 88px 96px 68px 68px) for header, data, and footnote rows so columns align throughout the table.",
+      "Do apply navy (#1e3a5f) text exclusively to dollar-denominated values and citation left-border stripes.",
+      "Do use footnote-bg (#f4f4f0) as the tonal step for all expanded/recessed content blocks; it is the only depth mechanism.",
+      "Do present section heads and column labels as tracked uppercase Condensed (9px, ls 0.13–0.16em).",
+      "Do display citation paths as breadcrumbs (a › b › c) in IBM Plex Sans Condensed with an ExternalLink icon — the path is a navigation affordance, not a data value.",
+      "Do open source email drill-through links in a new tab with rel='noreferrer' so the dashboard remains in view."
+    ],
+    "donts": [
+      "Don't use box-shadow or drop-shadow on any element. Depth is tonal only.",
+      "Don't apply border-radius to any interactive element (rows, buttons, containers). Radius 0 is the structural invariant.",
+      "Don't use navy (#1e3a5f) as a panel fill, section background, or decorative block color anywhere outside the top bar.",
+      "Don't use IBM Plex Mono for citation path links — these are navigation identifiers, not measurements.",
+      "Don't introduce a third typeface, a system display face, or an icon font. The two-family set is closed.",
+      "Don't add rounded cards, floating panels, or any grid-of-cards layout. The continuous ruled table is the only container primitive.",
+      "Don't expose validation pass rates, batch counts, or pipeline metadata to the executive audience — that is evaluator-only context available through the citation drill-through."
+    ]
+  }
+}
